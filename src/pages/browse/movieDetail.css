@@ -1,0 +1,85 @@
+/* Bao bọc toàn bộ khung chi tiết */
+.movieDetail {
+  display: flex;
+  flex-direction: row;
+  padding: 40px;
+  background-color: #141414; /* Màu nền tối chuẩn giao diện xem phim */
+  color: white;
+  margin-top: 20px;
+  gap: 30px; /* Khoảng cách giữa 2 cột */
+  border-radius: 8px; /* Bo góc cho mềm mại */
+}
+
+/* Cột bên trái: Chứa thông tin chữ */
+.movieDetail__left {
+  flex: 1; /* Chiếm 1 phần không gian */
+  display: flex;
+  flex-direction: column;
+}
+
+.movieDetail__left h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.movieDetail__left hr {
+  border: 0;
+  height: 1px;
+  background-color: #333;
+  margin-bottom: 20px;
+}
+
+.movieDetail__rating {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.movieDetail__rating strong {
+  color: #fff;
+}
+
+.movieDetail__overview {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-top: 20px;
+  text-align: justify;
+}
+
+/* Cột bên phải: Chứa Video Trailer hoặc Ảnh Backdrop */
+.movieDetail__right {
+  flex: 2; /* Chiếm 2 phần không gian (to hơn cột thông tin) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style cho ảnh Backdrop nếu không có Trailer */
+.movieDetail__backdrop {
+  width: 100%;
+  height: 400px; /* Bằng với chiều cao của Youtube opts */
+  object-fit: cover; /* Giữ tỷ lệ ảnh, không bị méo */
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* -- HIỆU ỨNG RESPONSIVE CHO ĐIỆN THOẠI/TABLET -- */
+@media (max-width: 800px) {
+  .movieDetail {
+    flex-direction: column; /* Đẩy video xuống dưới chữ khi màn hình nhỏ */
+    padding: 20px;
+  }
+
+  .movieDetail__left {
+    margin-bottom: 30px;
+  }
+
+  .movieDetail__left h2 {
+    font-size: 1.8rem;
+  }
+
+  .movieDetail__right {
+    width: 100%;
+  }
+}

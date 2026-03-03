@@ -1,0 +1,87 @@
+
+.search-page {
+  padding-top: 100px; /* Tránh bị Navbar che */
+  min-height: 100vh;
+  background-color: #111;
+  color: white;
+}
+.search-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  width: 50%;
+  margin: 0 auto 30px auto;
+  padding: 30px;
+  border-radius: 5px;
+  flex-direction: column;
+}
+
+.search-form-control {
+  width: 100%;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #00bbec;
+  display: flex;
+  justify-content: space-between;
+}
+
+.search-form-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1.2rem;
+  color: #333;
+  font-style: italic;
+}
+
+.search-btn-group {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 10px;
+}
+
+.btn-submit {
+  background-color: #00bbec;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-reset {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.result-list {
+  padding: 20px;
+}
+
+.result-list h2 {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.row__posters.search-resuls-container {
+  display: flex;
+  flex-wrap: wrap; /* Cho phép xuống dòng */
+  gap: 10px;
+  /* justify-content: center; */
+  overflow-y: hidden; /* Tắt scroll ngang của trang chủ */
+}
+
+.row__poster.search-poster {
+  width: 150px; /* Cố định kích thước ảnh trong trang tìm kiếm */
+  height: auto;
+  transition: transform 450ms;
+}
+
+.row__poster.search-poster:hover {
+  transform: scale(1.08);
+}

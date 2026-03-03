@@ -1,0 +1,94 @@
+.row {
+    color: white;
+    margin-left: 20px;
+}
+
+.row_title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Container chứa ảnh, cho phép cuộn ngang */
+.row_posters {
+    display: flex;
+    overflow-y: hidden; /* Ẩn thanh cuộn dọc */
+    overflow-x: scroll; /* Hiện thanh cuộn ngang */
+    padding: 20px;
+    gap: 10px; /* Khoảng cách giữa các ảnh */
+}
+
+/* Ẩn thanh scrollbar đi cho đẹp (Giống Netflix thật) */
+.row_posters::-webkit-scrollbar {
+    display: none;
+}
+
+/* Style cho ảnh phim bình thường (Ảnh ngang) */
+.row_poster {
+    object-fit: contain;
+    width: 100%;
+    max-height: 100px; /* Chiều cao cố định */
+    transition: transform 450ms; /* Hiệu ứng zoom mượt */
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Hiệu ứng khi di chuột vào ảnh */
+.row_poster:hover {
+    transform: scale(1.08); /* Phóng to lên 1.08 lần */
+    opacity: 1;
+}
+
+/* Style riêng cho ảnh Poster lớn (Ảnh dọc - Netflix Originals) */
+.row_posterLarge {
+    max-height: 250px; /* Cao hơn ảnh thường */
+}
+
+.row_posterLarge:hover {
+    transform: scale(1.09);
+}
+
+/* MovieList.css */
+
+.row {
+    margin-left: 20px;
+    color: white;
+}
+
+.row__posters {
+    display: flex; /* Xếp ảnh nằm ngang */
+    overflow-y: hidden; /* Ẩn cuộn dọc */
+    overflow-x: scroll; /* Cho phép cuộn ngang */
+    padding: 20px; /* Thêm khoảng trống để khi ảnh phóng to không bị mất cạnh */
+    
+    /* Ẩn thanh cuộn cho Chrome, Safari, Opera */
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+    scroll-behavior: smooth; /* Cuộn mượt mà */
+}
+
+/* Ẩn thanh cuộn (tiếp) */
+.row__posters::-webkit-scrollbar {
+    display: none;
+}
+
+.row__poster {
+    width: 100%;
+    object-fit: contain;
+    max-height: 100px; /* Chiều cao ảnh thường */
+    margin-right: 10px; /* Khoảng cách giữa các phim */
+    transition: transform 450ms; /* Tốc độ phóng to mượt mà */
+    cursor: pointer;
+}
+
+.row__posterLarge {
+    max-height: 250px; /* Chiều cao cho ảnh hàng Top (Netflix Originals) */
+}
+
+/* --- HIỆU ỨNG HOVER --- */
+.row__poster:hover {
+    transform: scale(1.09); /* Phóng to ảnh lên 1.09 lần */
+    opacity: 1;
+    z-index: 10; /* Đưa ảnh nổi lên trên các ảnh khác */
+}

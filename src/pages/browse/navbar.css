@@ -1,0 +1,31 @@
+.navbarContainer{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100; 
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    color: red;
+    padding: 10px 20px;
+
+    transition-timing-function: ease-in;
+    transition: all 0.5s;
+}
+
+.nav-black{
+    background-color: #111;
+}
+
+.nav-transparent{
+    background-color:transparent ;
+    
+}
+
+.svg-inline--fa{
+    width: 20px;   
+    height: 20px;  
+    
+}
