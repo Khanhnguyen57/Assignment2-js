@@ -1,6 +1,6 @@
 import React, {useState , useEffect} from "react";
 import YouTube from "react-youtube";
-import './MovieDetail.css'; 
+import './movieDetail.css'; 
 const API_KEY = "ff6613b907c50bf0c61c8aa3aac59eb0";
 const movieTrailerUrl = "https://api.themoviedb.org/3/movie";
 
